@@ -835,6 +835,63 @@ h2.headline {
 }
 
 /* === SLIDE 10: FIN === */
+/* === SLIDE 11: PUNCHLINE / ФИНАЛ === */
+.slide.punch-slide {
+  justify-content: center; align-items: flex-start;
+  padding-left: 8vw;
+}
+.slide.punch-slide .punch-title {
+  font-family: 'Inter Tight', sans-serif;
+  font-size: clamp(3.5rem, 11vw, 13rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 0.92;
+  margin: 0;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.9s 0.2s, transform 0.9s 0.2s;
+}
+.slide.punch-slide.active .punch-title {
+  opacity: 1;
+  transform: translateY(0);
+}
+.slide.punch-slide .punch-list {
+  margin-top: 4vh;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 0.8em;
+  align-items: baseline;
+  font-family: 'Inter Tight', sans-serif;
+  font-size: clamp(1.6rem, 2.6vw, 2.6rem);
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  max-width: 84vw;
+}
+.slide.punch-slide .punch-list .strike {
+  text-decoration: line-through;
+  text-decoration-color: var(--fg-soft);
+  text-decoration-thickness: 1.5px;
+  color: var(--fg-soft);
+  opacity: 0.85;
+}
+.slide.punch-slide .punch-list .dim {
+  color: var(--fg-dim);
+}
+.slide.punch-slide .punch-thanks {
+  margin-top: 6vh;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--fg-soft);
+  opacity: 0;
+  transition: opacity 0.9s 1.4s;
+}
+.slide.punch-slide.active .punch-thanks {
+  opacity: 1;
+}
+
 .slide.fin {
   justify-content: center; align-items: flex-start;
 }
