@@ -17,5 +17,3 @@ desktop.ini
 # Logs
 *.log
 logs/
-# Тестовая директория (чужой проект)
-agent-swarm-workshop-test/
